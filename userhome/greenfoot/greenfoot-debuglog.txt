@@ -1,0 +1,268 @@
+Greenfoot run started: Fri Dec 01 19:14:25 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\Desktop\gf 1\las
+1701454465728: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+java.io.FileNotFoundException while reading import cache: userhome\greenfoot\import-cache.xml (The system cannot find the file specified)
+====
+
+====
+Greenfoot run started: Fri Dec 01 19:15:04 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\Desktop\gf 1\las
+1701454505565: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Thu Dec 07 19:08:11 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1701972493173: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Fri Dec 08 13:09:26 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702037368312: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Fri Dec 08 13:11:25 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702037485906: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Sun Dec 10 20:50:30 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702237831886: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Mon Dec 11 06:44:13 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702273454710: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Mon Dec 11 18:52:44 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702317165740: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Tue Dec 12 13:52:23 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702385544526: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Tue Dec 12 16:09:39 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702393780928: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Wed Dec 13 15:14:10 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702476852188: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Wed Dec 13 15:18:27 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702477108430: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Fri Dec 15 12:55:53 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702641354566: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Fri Dec 15 12:59:04 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702641545647: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Fri Dec 15 13:11:33 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702642294159: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Fri Dec 15 17:10:11 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1702656611818: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Wed Dec 20 15:25:52 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1703082353625: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+Greenfoot run started: Wed Dec 20 18:02:43 CET 2023
+Greenfoot version: 3.7.1
+Java version 11.0.14.1
+JavaFX version 11.0.13.1+1
+Virtual machine: OpenJDK 64-Bit Server VM 11.0.14.1+1 (Eclipse Adoptium)
+Running on: Windows 10 10.0 (amd64)
+Java Home: C:\Users\fabih\Desktop\greenfoot\jdk
+----
+Opening project: C:\Users\fabih\OneDrive - OAUH\greenfoot\gf 1\las
+1703091763838: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.

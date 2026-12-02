@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Player
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Player\ here.\r\n\ \r\n\ @author\ Fabian\ Schlatter\ \r\n\ @version\ 15.12.2023\r\n
+comment1.params=
+comment1.target=Player()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Player.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Act\ -\ do\ whatever\ the\ Player\ wants\ to\ do.\ This\ method\ is\ called\ whenever\r\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment.\r\n
+comment3.params=
+comment3.target=void\ turnToMouse()
+comment3.text=\r\n\ This\ method\ makes\ the\ player\ rotate\ towards\ the\ mouse\r\n
+comment4.params=
+comment4.target=void\ move()
+comment4.text=\r\n\ This\ method\ moves\ the\ player\ with\ the\ movement\ keys\ (WASD,\ arrows)\r\n
+comment5.params=
+comment5.target=void\ shoot()
+comment5.text=\r\n\ This\ method\ spawns\ the\ projectiles\r\n
+comment6.params=level
+comment6.target=void\ upgrade(int)
+comment6.text=\r\n\ This\ method\ gives\ the\ player\ a\ stronger\ weapon\r\n
+comment7.params=img
+comment7.target=void\ changeImage(java.lang.String)
+comment7.text=\r\n\ This\ method\ sizes\ the\ player\ image\ to\ proper\ dimensions\ \r\n
+numComments=8
